@@ -1,0 +1,8 @@
+=== ML-IDS Cleaning & Leakage Audit Log ===
+Initial Rows: 2,830,743
+Final Cleaned Rows: 2,520,798
+Duplicates Removed: 307,078
+Nulls / Inf Handled: 5,734
+Dropped Leakage Columns: []
+Dropped Constant Columns (8): ['Bwd PSH Flags', 'Bwd URG Flags', 'Fwd Avg Bytes/Bulk', 'Fwd Avg Packets/Bulk', 'Fwd Avg Bulk Rate', 'Bwd Avg Bytes/Bulk', 'Bwd Avg Packets/Bulk', 'Bwd Avg Bulk Rate']
+Data Quality Score: 89.05%
